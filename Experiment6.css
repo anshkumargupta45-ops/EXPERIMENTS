@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  padding: 20px;
+}
+
+/* Outer Bordered Container */
+.page-wrapper {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 15px;
+  border: 1.5px solid #222222;
+  background-color: #f4f6f8;
+}
+
+/* Black Header Bar */
+.header-bar {
+  width: 100%;
+  background-color: #1f1f1f;
+  color: #ffffff;
+  text-align: center;
+  padding: 14px 10px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Centering Area for the Card */
+.main-content {
+  display: flex;
+  justify-content: center;
+  padding: 25px 10px 15px 10px;
+}
+
+/* Product Card */
+.product-card {
+  width: 100%;
+  max-width: 340px;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 12px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Product Image Container */
+.image-box {
+  width: 100%;
+  height: 180px;
+  background-color: #eeeeee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.image-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Text & Pricing Details */
+.product-title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #111111;
+  margin-bottom: 6px;
+}
+
+.product-desc {
+  font-size: 12px;
+  color: #666666;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.price-row {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.current-price {
+  font-size: 15px;
+  font-weight: bold;
+  color: #157347;
+}
+
+.old-price {
+  font-size: 13px;
+  color: #999999;
+  text-decoration: line-through;
+}
+
+/* Blue Button */
+.add-btn {
+  width: 100%;
+  background-color: #0b66c3;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background-color: #09529d;
+}
